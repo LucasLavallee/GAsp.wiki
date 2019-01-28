@@ -1,2 +1,2 @@
-git submodule init
+git submodule init <br/>
 git submodule update
